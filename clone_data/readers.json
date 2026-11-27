@@ -1,0 +1,482 @@
+{
+ "pfs": [
+  "spc270_2512_librivox",
+  "spc270_amantiumirae_pfs_64kb.mp3",
+  212.0
+ ],
+ "sc": [
+  "spc270_2512_librivox",
+  "spc270_annabellee_sc_64kb.mp3",
+  145.0
+ ],
+ "el": [
+  "spc270_2512_librivox",
+  "spc270_autumnday_el_64kb.mp3",
+  80.0
+ ],
+ "ids": [
+  "spc270_2512_librivox",
+  "spc270_childssongofchristmas_ids_64kb.mp3",
+  97.0
+ ],
+ "pds": [
+  "spc270_2512_librivox",
+  "spc270_gratefulnesse_pds_64kb.mp3",
+  90.0
+ ],
+ "bg": [
+  "spc270_2512_librivox",
+  "spc270_inrosegarden_bg_64kb.mp3",
+  84.0
+ ],
+ "wt": [
+  "spc270_2512_librivox",
+  "spc270_liebestod_wt_64kb.mp3",
+  137.0
+ ],
+ "sd": [
+  "spc270_2512_librivox",
+  "spc270_mutability_sd_64kb.mp3",
+  77.0
+ ],
+ "ml": [
+  "spc270_2512_librivox",
+  "spc270_parting_ml_64kb.mp3",
+  153.0
+ ],
+ "tg": [
+  "spc270_2512_librivox",
+  "spc270_sirchristopherjjones_tg_64kb.mp3",
+  213.0
+ ],
+ "rfs": [
+  "spc271_2601_librivox",
+  "spc271_christmasbells_rfs_64kb.mp3",
+  100.0
+ ],
+ "bwc": [
+  "spc271_2601_librivox",
+  "spc271_curfewsongofengland_bwc_64kb.mp3",
+  143.0
+ ],
+ "jd": [
+  "spc271_2601_librivox",
+  "spc271_knightingofsirloinofbeefbycharlessecond_jd_64kb.mp3",
+  78.0
+ ],
+ "ams": [
+  "spc271_2601_librivox",
+  "spc271_signschristmas_ams_64kb.mp3",
+  114.0
+ ],
+ "tp": [
+  "spc272_2602_librivox",
+  "spc272_afterblenheim_tp_64kb.mp3",
+  199.0
+ ],
+ "rjc": [
+  "spc272_2602_librivox",
+  "spc272_donkey_rjc_64kb.mp3",
+  79.0
+ ],
+ "mlm": [
+  "spc272_2602_librivox",
+  "spc272_mastools_mlm_64kb.mp3",
+  144.0
+ ],
+ "an": [
+  "spc272_2602_librivox",
+  "spc272_odeonsolitude_an_64kb.mp3",
+  93.0
+ ],
+ "lv": [
+  "spc272_2602_librivox",
+  "spc272_tobuddhaseatedonlotusthrone_lv_64kb.mp3",
+  129.0
+ ],
+ "ep": [
+  "spc272_2602_librivox",
+  "spc272_xxi_ep_64kb.mp3",
+  225.0
+ ],
+ "fen": [
+  "spc273_2603_librivox",
+  "spc273_cryfromshore_fen_64kb.mp3",
+  128.0
+ ],
+ "dc": [
+  "spc273_2603_librivox",
+  "spc273_if_dc_64kb.mp3",
+  135.0
+ ],
+ "lm": [
+  "spc274_2604_librivox",
+  "spc274_chargeofthelightbrigade_lm_64kb.mp3",
+  152.0
+ ],
+ "kha": [
+  "spc274_2604_librivox",
+  "spc274_if_kha_64kb.mp3",
+  107.0
+ ],
+ "kg": [
+  "spc274_2604_librivox",
+  "spc274_littledragon_kg_64kb.mp3",
+  164.0
+ ],
+ "wbe": [
+  "spc275_2605_librivox",
+  "spc275_captivesquirrel_wbe_64kb.mp3",
+  101.0
+ ],
+ "aa": [
+  "spc275_2605_librivox",
+  "spc275_chargeofthelightbrigade_aa_64kb.mp3",
+  118.0
+ ],
+ "lg": [
+  "spc275_2605_librivox",
+  "spc275_growingblind_lg_64kb.mp3",
+  85.0
+ ],
+ "asm": [
+  "spc275_2605_librivox",
+  "spc275_hodgethecat_asm_64kb.mp3",
+  211.0
+ ],
+ "lj": [
+  "spc275_2605_librivox",
+  "spc275_windynights_lj_64kb.mp3",
+  75.0
+ ],
+ "a": [
+  "spc276_2606_librivox",
+  "spc276_love_a_64kb.mp3",
+  76.0
+ ],
+ "na": [
+  "spc276_2606_librivox",
+  "spc276_ocaptainmycaptain_na_64kb.mp3",
+  127.0
+ ],
+ "mdl": [
+  "spc276_2606_librivox",
+  "spc276_whenwetwoparted_mdl_64kb.mp3",
+  84.0
+ ],
+ "pac": [
+  "spc277_2607_librivox",
+  "spc277_godsworld_pac_64kb.mp3",
+  71.0
+ ],
+ "kd": [
+  "spc277_2607_librivox",
+  "spc277_lovesickscarecrow_kd_64kb.mp3",
+  118.0
+ ],
+ "df": [
+  "spc277_2607_librivox",
+  "spc277_weareseven_df_64kb.mp3",
+  161.0
+ ],
+ "kri": [
+  "spc279_2609_librivox",
+  "spc279_mystrawberry_kri_64kb.mp3",
+  110.0
+ ],
+ "djb": [
+  "spc280_2610_librivox",
+  "spc280_oldmanplatypus_djb_64kb.mp3",
+  93.0
+ ],
+ "vv": [
+  "spc280_2610_librivox",
+  "spc280_youth_vv_64kb.mp3",
+  150.0
+ ],
+ "ve": [
+  "short_poetry_009_librivox",
+  "cancion_del_pirata_espronceda_ve_64kb.mp3",
+  169.0
+ ],
+ "cp": [
+  "short_poetry_009_librivox",
+  "corruption_vaughan_cp_64kb.mp3",
+  143.0
+ ],
+ "add": [
+  "short_poetry_009_librivox",
+  "dover_beach_arnold_add_64kb.mp3",
+  145.0
+ ],
+ "rg": [
+  "short_poetry_009_librivox",
+  "each_in_his_own_tongue_carruth_rg_64kb.mp3",
+  138.0
+ ],
+ "jpm": [
+  "short_poetry_009_librivox",
+  "next_morning_hartley_jpm_64kb.mp3",
+  93.0
+ ],
+ "jb": [
+  "short_poetry_009_librivox",
+  "road_not_taken_frost_jb_64kb.mp3",
+  95.0
+ ],
+ "kll": [
+  "short_poetry_009_librivox",
+  "sir_launcelot_and_queen_guinevere_tennyson_kll_64kb.mp3",
+  179.0
+ ],
+ "tt": [
+  "short_poetry_009_librivox",
+  "sonnet_xii_browning_tt_64kb.mp3",
+  72.0
+ ],
+ "kh": [
+  "short_poetry_009_librivox",
+  "topsy_turvy_world_rands_kh_64kb.mp3",
+  70.0
+ ],
+ "bb": [
+  "spc255_2409_librivox",
+  "spc255_methoughtIsawmylate_bb_64kb.mp3",
+  107.0
+ ],
+ "pt": [
+  "spc255_2409_librivox",
+  "spc255_nutting_pt_64kb.mp3",
+  164.0
+ ],
+ "dg": [
+  "spc255_2409_librivox",
+  "spc255_requiem_dg_64kb.mp3",
+  101.0
+ ],
+ "mm": [
+  "spc255_2409_librivox",
+  "spc255_tomyfriends_mm_64kb.mp3",
+  72.0
+ ],
+ "tb": [
+  "spc255_2409_librivox",
+  "spc255_whitemoth_tb_64kb.mp3",
+  121.0
+ ],
+ "jat": [
+  "spc256_2410_librivox",
+  "spc256_gems_jat_64kb.mp3",
+  101.0
+ ],
+ "ds": [
+  "spc256_2410_librivox",
+  "spc256_iam_ds_64kb.mp3",
+  111.0
+ ],
+ "alp": [
+  "spc257_2_2411_librivox",
+  "spc257_backterlittlelon_alp_64kb.mp3",
+  156.0
+ ],
+ "gln": [
+  "spc257_2_2411_librivox",
+  "spc257_woodfires_gln_64kb.mp3",
+  100.0
+ ],
+ "tk": [
+  "spc258_2412_librivox",
+  "spc258_bondandfree_tk_64kb.mp3",
+  100.0
+ ],
+ "sds": [
+  "spc258_2412_librivox",
+  "spc258_callofthewild_sds_64kb.mp3",
+  165.0
+ ],
+ "tc": [
+  "spc258_2412_librivox",
+  "spc258_godsgrandeur_tc_64kb.mp3",
+  95.0
+ ],
+ "ts": [
+  "spc258_2412_librivox",
+  "spc258_sneezles_ts_64kb.mp3",
+  88.0
+ ],
+ "ps": [
+  "spc259_2501_librivox",
+  "spc259_deathinbattle_ps_64kb.mp3",
+  104.0
+ ],
+ "apc": [
+  "spc259_2501_librivox",
+  "spc259_deathslectureandthefuneralofayounggentleman_apc_64kb.mp3",
+  130.0
+ ],
+ "mwh": [
+  "spc259_2501_librivox",
+  "spc259_horacebk2_mwh_64kb.mp3",
+  154.0
+ ],
+ "cb": [
+  "spc260_2502_librivox",
+  "spc260_becauseicouldnotstopfordeath_cb_64kb.mp3",
+  82.0
+ ],
+ "fe": [
+  "spc260_2502_librivox",
+  "spc260_ozymandias_fe_64kb.mp3",
+  71.0
+ ],
+ "kt": [
+  "spc260_2502_librivox",
+  "spc260_songoftheseawind_kt_64kb.mp3",
+  88.0
+ ],
+ "jw": [
+  "spc261_2503_librivox",
+  "spc261_sonnetofmoon_jw_64kb.mp3",
+  74.0
+ ],
+ "ls": [
+  "spc261_2503_librivox",
+  "spc261_tofathertime_ls_64kb.mp3",
+  96.0
+ ],
+ "pjh": [
+  "spc262_2504_librivox",
+  "spc262_boyssong_pjh_64kb.mp3",
+  105.0
+ ],
+ "chw": [
+  "spc262_2504_librivox",
+  "spc262_grave-tree_chw_64kb.mp3",
+  223.0
+ ],
+ "astp": [
+  "spc262_2504_librivox",
+  "spc262_littlebreeches_astp_64kb.mp3",
+  178.0
+ ],
+ "me": [
+  "spc262_2504_librivox",
+  "spc262_songforaustralia_me_64kb.mp3",
+  196.0
+ ],
+ "clp": [
+  "spc263_2505_librivox",
+  "spc263_balladofwilliamsycamore_clp_64kb.mp3",
+  224.0
+ ],
+ "rea": [
+  "spc263_2505_librivox",
+  "spc263_breathestheretheman_rea_64kb.mp3",
+  88.0
+ ],
+ "rch": [
+  "spc263_2505_librivox",
+  "spc263_isawinlouisianaaliveoakgrowing_rch_64kb.mp3",
+  82.0
+ ],
+ "tm": [
+  "spc264_2506_librivox",
+  "spc264_fiddlerjones_tm_64kb.mp3",
+  108.0
+ ],
+ "ewc": [
+  "spc264_2506_librivox",
+  "spc264_ladyclare_ewc_64kb.mp3",
+  240.0
+ ],
+ "cms": [
+  "spc264_2506_librivox",
+  "spc264_muscovyduck_cms_64kb.mp3",
+  115.0
+ ],
+ "dcs": [
+  "spc266_2508_librivox",
+  "spc266_sleeper_dcs_64kb.mp3",
+  93.0
+ ],
+ "dtsh": [
+  "spc267_2509_librivox",
+  "spc267_autumninthewest_dtsh_64kb.mp3",
+  207.0
+ ],
+ "mas": [
+  "spc267_2509_librivox",
+  "spc267_ladyoflakechase2_mas_64kb.mp3",
+  72.0
+ ],
+ "sp": [
+  "spc268_2510_librivox",
+  "spc268_mrnobody_sp_64kb.mp3",
+  89.0
+ ],
+ "er": [
+  "spc269_2511_librivox",
+  "spc269_elevatorboy_er_64kb.mp3",
+  72.0
+ ],
+ "mb": [
+  "short_poetry_029_librivox",
+  "all_religions_are_one_blake_mb_64kb.mp3",
+  169.0
+ ],
+ "jeb": [
+  "short_poetry_029_librivox",
+  "hymn_donne_jeb_64kb.mp3",
+  95.0
+ ],
+ "stl": [
+  "short_poetry_029_librivox",
+  "if_kipling_stl_64kb.mp3",
+  99.0
+ ],
+ "amm": [
+  "short_poetry_029_librivox",
+  "mill_robinson_amm_64kb.mp3",
+  125.0
+ ],
+ "lkm": [
+  "short_poetry_029_librivox",
+  "on_the_building_of_springfield_lindsay_lkm_64kb.mp3",
+  194.0
+ ],
+ "dt": [
+  "short_poetry_056_librivox",
+  "change_upon_change_browning_dt_64kb.mp3",
+  103.0
+ ],
+ "cjrg": [
+  "short_poetry_056_librivox",
+  "night-wind_lloyd_cjrg_64kb.mp3",
+  81.0
+ ],
+ "mds": [
+  "short_poetry_056_librivox",
+  "three_fishers_kingsley_mds_64kb.mp3",
+  92.0
+ ],
+ "cc": [
+  "short_poetry_056_librivox",
+  "tothesecretrose_yeats_cc_64kb.mp3",
+  131.0
+ ],
+ "drb": [
+  "short_poetry_058_librivox",
+  "carecharmersleep_daniel_drb_64kb.mp3",
+  76.0
+ ],
+ "ks": [
+  "short_poetry_058_librivox",
+  "song_of_myself_20_whitman_ks_64kb.mp3",
+  154.0
+ ],
+ "cjm": [
+  "short_poetry_058_librivox",
+  "upon_the_banks_reid_cjm_64kb.mp3",
+  78.0
+ ]
+}

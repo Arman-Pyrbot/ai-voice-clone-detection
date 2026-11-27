@@ -1,0 +1,6 @@
+torch
+librosa
+soundfile
+pyarrow
+scikit-learn
+gradio
