@@ -4,6 +4,10 @@ Upload a voice recording and the app tells you whether it sounds real or AI-gene
 
 Team: Arman Pyrbot (S24CSEU0681), Anupam Udeniya (S24CSEU0641), Tanmay Jain (S24CSEU0580)
 
+Guide: Prof. Kimmi Gupta, School of Computer Science Engineering and Technology, Bennett University
+
+The report, paper and slides are in `docs/`.
+
 ## How it works
 
 The audio is cut into 2-second chunks and turned into spectrograms. Three small CNNs look at each chunk: one sees the whole chunk, one only the voiced frames (vowels) and one only the unvoiced frames (sounds like s, f, sh). Their scores are averaged. The voiced/unvoiced idea comes from Sivaraman, Tak and Khoury (ICASSP 2025).
@@ -22,7 +26,8 @@ The audio is cut into 2-second chunks and turned into spectrograms. Three small 
 | `models/` | Trained weights and test results |
 | `clone_data/` | Reader list and sentences used for the clones |
 | `demo/` | 20 demo clips that were not used in training (see `demo/SOURCES.md`) |
-| `docs/` | Architecture diagram |
+| `analysis/` | Scripts for the extra figures and tables in the paper |
+| `docs/` | Report, paper, slides and architecture diagram |
 
 ## Setup
 
@@ -67,6 +72,17 @@ python train.py
 
 Making the clones takes the longest (under an hour on a laptop GPU).
 
+## Analysis
+
+These need `data/` from `prepare_data.py` and write to `analysis/out/`:
+
+```bash
+python analysis/eval_plots.py   # ROC curves and score histograms, checks against models/results.json
+python analysis/tts_map.py      # links TTS chunks to their source files
+python analysis/per_source.py   # results per TTS service (run tts_map.py first)
+python analysis/plots.py        # mean mel spectrum per class, real vs clone spectrograms
+```
+
 ## Data
 
 - Fake-or-Real, 2-second version (Reimao and Tzerpos, 2019): https://bil.eecs.yorku.ca/datasets/
@@ -84,4 +100,4 @@ On the test sets (full numbers in `models/results.json`):
 | Unvoiced only | 96.0% | 88.1% | 81.7% |
 | Average of 3 | 93.8% | 90.2% | 93.5% |
 
-On the demo set it gets 15 of 20 right. It still misses some clones, and ElevenLabs voices are the hardest to catch. Our first version, trained without our clone set, missed every demo clone. The report explains why.
+On the demo set it gets 15 of 20 right. It still misses some clones, and ElevenLabs voices are the hardest to catch (60% of ElevenLabs test files caught, against 91 to 100% for Amazon Polly, Kokoro and Hume AI). Our first version, trained without our clone set, missed every demo clone. The report explains why.

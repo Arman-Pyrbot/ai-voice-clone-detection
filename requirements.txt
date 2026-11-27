@@ -4,3 +4,4 @@ soundfile
 pyarrow
 scikit-learn
 gradio
+matplotlib
